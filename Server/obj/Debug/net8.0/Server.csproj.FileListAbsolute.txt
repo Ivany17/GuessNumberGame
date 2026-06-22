@@ -24,3 +24,4 @@ C:\Users\Tester\Desktop\Projects\GuessNumberGame\Server\obj\Debug\net8.0\refint\
 C:\Users\Tester\Desktop\Projects\GuessNumberGame\Server\obj\Debug\net8.0\Server.pdb
 C:\Users\Tester\Desktop\Projects\GuessNumberGame\Server\obj\Debug\net8.0\Server.genruntimeconfig.cache
 C:\Users\Tester\Desktop\Projects\GuessNumberGame\Server\obj\Debug\net8.0\ref\Server.dll
+C:\Users\Tester\Desktop\Projects\GuessNumberGame\Server\bin\Debug\net8.0\Server.staticwebassets.runtime.json
