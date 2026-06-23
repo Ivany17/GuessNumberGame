@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "uqEzfAuBVRWkqN/j4HiUVOZvsh5vgdjDvQvxnS/cAdE=",
+  "Hash": "8ruFyqhYCb4ATn5SnDpTLMM1WlTzNxajuXuf/U7bkMk=",
   "Source": "Server",
   "BasePath": "_content/Server",
   "Mode": "Default",
@@ -16,6 +16,25 @@
     }
   ],
   "Assets": [
+    {
+      "Identity": "C:\\Users\\Tester\\Desktop\\Projects\\GuessNumberGame\\Server\\wwwroot\\app.js",
+      "SourceId": "Server",
+      "SourceType": "Discovered",
+      "ContentRoot": "C:\\Users\\Tester\\Desktop\\Projects\\GuessNumberGame\\Server\\wwwroot\\",
+      "BasePath": "_content/Server",
+      "RelativePath": "app.js",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "PreferTarget",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\app.js"
+    },
     {
       "Identity": "C:\\Users\\Tester\\Desktop\\Projects\\GuessNumberGame\\Server\\wwwroot\\index.html",
       "SourceId": "Server",

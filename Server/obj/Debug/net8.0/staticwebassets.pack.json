@@ -1,6 +1,10 @@
 {
   "Files": [
     {
+      "Id": "C:\\Users\\Tester\\Desktop\\Projects\\GuessNumberGame\\Server\\wwwroot\\app.js",
+      "PackagePath": "staticwebassets\\app.js"
+    },
+    {
       "Id": "C:\\Users\\Tester\\Desktop\\Projects\\GuessNumberGame\\Server\\wwwroot\\index.html",
       "PackagePath": "staticwebassets\\index.html"
     },
