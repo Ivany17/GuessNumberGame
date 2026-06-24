@@ -14,15 +14,15 @@ app.MapGet("/guess", (int number) =>
     }
     if (number == secretNumber)
     {
-        return "Correct!";
+        return $"{number} is correct!";
     }
     else if (number > secretNumber)
     {
-        return "Less!";
+        return $"Less than {number}!";
     }
     else
     {
-        return "More!";
+        return $"More than {number}!";
     }
 });
 

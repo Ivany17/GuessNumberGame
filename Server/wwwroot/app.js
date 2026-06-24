@@ -1,21 +1,36 @@
+let attempts = 0;
+
 const checkButton = document.getElementById('checkBtn');
+const result = document.getElementById('result');
+const guessInput = document.getElementById('guessInput');
+const tries = document.getElementById('attempts');
+tries.textContent = `Attempts: ${attempts}`;
 
-
-checkButton.addEventListener('click', async () => {
+async function handleGuess() {
     try {
         let userGuess = Number(guessInput.value);
         if(!isNaN(userGuess) && userGuess !== ""){
             console.log(userGuess);
+            attempts++;
+            tries.textContent = `Attempts: ${attempts}`;
         } else {
             console.log("Введіть число!");
+            return;
         }
         const response = await fetch("/guess?number=" + userGuess);
         const data = await response.text();
-        console.log(data);
+        result.textContent = data;
+        guessInput.value = "";
     } catch (error) {
         console.log(error);
     }
+}
+
+checkButton.addEventListener('click', () => {
+    handleGuess();
 });
-
-const guessInput = document.getElementById('guessInput');
-
+guessInput.addEventListener('keydown', (event) => {
+    if(event.key === 'Enter'){
+        handleGuess();
+    }
+});
