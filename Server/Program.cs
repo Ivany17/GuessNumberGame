@@ -26,4 +26,10 @@ app.MapGet("/guess", (int number) =>
     }
 });
 
+app.MapGet("/reset", () =>
+{
+    secretNumber = null;
+    return "Game reset";
+});
+
 app.Run();

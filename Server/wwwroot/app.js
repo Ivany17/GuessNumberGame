@@ -1,6 +1,7 @@
 let attempts = 0;
 
 const checkButton = document.getElementById('checkBtn');
+const newGameBtn = document.getElementById('newGameBtn');
 const result = document.getElementById('result');
 const guessInput = document.getElementById('guessInput');
 const tries = document.getElementById('attempts');
@@ -33,4 +34,12 @@ guessInput.addEventListener('keydown', (event) => {
     if(event.key === 'Enter'){
         handleGuess();
     }
+});
+newGameBtn.addEventListener('click', async () => {
+    result.textContent = "";
+    attempts = 0;
+    guessInput.value = "";
+    tries.textContent = attempts;
+    const response = await fetch("/reset");
+    const data = await response.text();
 });

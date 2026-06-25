@@ -38,3 +38,7 @@ div#result{
 #attempts{
     color: aliceblue;
 }
+#newGameBtn{
+    background-color: sandybrown;
+    color: white;
+}
